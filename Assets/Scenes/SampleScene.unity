@@ -540,6 +540,7 @@ GameObject:
   - component: {fileID: 317483436}
   - component: {fileID: 317483435}
   - component: {fileID: 317483437}
+  - component: {fileID: 317483438}
   m_Layer: 0
   m_Name: PickupPackage01
   m_TagString: Pickup
@@ -667,6 +668,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.53, y: 1.23}
   m_EdgeRadius: 0
+--- !u!114 &317483438
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 317483434}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d03158f472242a4092fe6b50b635913, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FloatingPackage
 --- !u!1 &370097766
 GameObject:
   m_ObjectHideFlags: 0
@@ -678,6 +691,7 @@ GameObject:
   - component: {fileID: 370097769}
   - component: {fileID: 370097768}
   - component: {fileID: 370097767}
+  - component: {fileID: 370097770}
   m_Layer: 0
   m_Name: PickupPackage03
   m_TagString: Pickup
@@ -805,6 +819,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &370097770
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 370097766}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d03158f472242a4092fe6b50b635913, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FloatingPackage
 --- !u!1 &439479779
 GameObject:
   m_ObjectHideFlags: 0
@@ -2460,6 +2486,7 @@ GameObject:
   - component: {fileID: 1250153030}
   - component: {fileID: 1250153029}
   - component: {fileID: 1250153028}
+  - component: {fileID: 1250153031}
   m_Layer: 0
   m_Name: PickupPackage02
   m_TagString: Pickup
@@ -2587,6 +2614,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1250153031
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1250153027}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d03158f472242a4092fe6b50b635913, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FloatingPackage
 --- !u!1 &1252572276
 GameObject:
   m_ObjectHideFlags: 0
