@@ -1,3 +1,4 @@
+using UnityEngine.SceneManagement;
 using UnityEngine;
 using TMPro;
 
@@ -18,6 +19,7 @@ public class Delivery : MonoBehaviour
     [SerializeField] TMP_Text scoreText;
     bool hasPackage = false;
     int score = 0;
+    int totalPackages = 3;
 
     void OnTriggerEnter2D(Collider2D other)
     {
@@ -34,6 +36,17 @@ public class Delivery : MonoBehaviour
             scoreText.text = "Score: " + score;
             Debug.Log("Package delivered!");
             Debug.Log("Score: " + score);
+
+            if (score >= totalPackages)
+            {
+                GetComponent<Driver>().enabled = false;
+                Invoke(nameof(Win), 2f);
+            }
         }
+    }
+
+    void Win()
+    {
+        SceneManager.LoadScene("Win");
     }
 }
