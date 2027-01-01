@@ -5,10 +5,17 @@ public class FloatingPackage : MonoBehaviour
 {
     Vector3 startPosition;
 
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         startPosition = transform.position;
         StartCoroutine(FloatPackage());
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
     }
 
     IEnumerator FloatPackage()
