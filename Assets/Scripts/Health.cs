@@ -1,3 +1,4 @@
+using UnityEngine.SceneManagement;
 using UnityEngine;
 using TMPro;
 
@@ -38,6 +39,17 @@ public class Health : MonoBehaviour
             flashTimer = 0.3f;
             healthText.text = "Health: " + health;
             Debug.Log("Health: " + health);
+
+            if (health <= 0)
+            {
+                GetComponent<Driver>().enabled = false;
+                Invoke(nameof(GameOver), 2f);
+            }
         }
     }   
+
+    void GameOver()
+    {
+        SceneManager.LoadScene("GameOver");
+    }
 }
